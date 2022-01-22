@@ -1,4 +1,3 @@
-
 # 1. NEED STATEMENT
 ## RANGOLI DRAWING ROBOT
 ### SCENARIO:  It’s the Diwali festival which is famous worldwide as the “festival of lights”. On this occasion the principal wants their whole ground to be decorated by Rangoli and wants it to be done in an unusual way. So the students are asked to prepare a Rangoli drawing robot.
@@ -108,6 +107,7 @@ The following are the members:
 ![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpg)
 
 # FUNCTION TREE 
+
 
 
 
