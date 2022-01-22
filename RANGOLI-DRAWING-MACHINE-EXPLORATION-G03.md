@@ -108,6 +108,8 @@ The following are the members:
 
 # FUNCTION TREE 
 ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/WhatsApp%20Image%202022-01-23%20at%202.42.28%20AM.jpeg)
+# FUNCTIONAL CLUSTERING 
+![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/FUNCTIONAL%20TREE.jpeg)
 
 
 
