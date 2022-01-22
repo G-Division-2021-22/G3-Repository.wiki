@@ -95,7 +95,7 @@ The following are the members:
 
 2. OLIVE DRAGO
 
-![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/olive%201.jpeg)
+![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/olive%201.jpeg)____
 
 
 3. EARL RODRIGUES
@@ -106,3 +106,7 @@ The following are the members:
 4. DEVRAJ YALAVIGI
 
 ![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpg)
+
+# FUNCTION TREE 
+
+
