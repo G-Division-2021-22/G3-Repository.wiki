@@ -88,23 +88,24 @@ The robot should draw various designs using rangoli and the designs must be free
 # 1.9 CONCEPT DESIGN
 1. DESIGN 1
 
-![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20sohail.jpg)|<img src="https://your-image-url.type" width="100" height="100">|
+|<img src="https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20sohail.jpg" width="700" height="800">|
 
 2. DESIGN 2
 
-![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20olive.jpg)
+|<img src="https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20olive.jpg" width="700" height="800">|
 
 3. DESIGN 3
 
-![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20earl.jpg)
+|<img src="https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20earl.jpg" width="700" height="800">|
 
 4. DESIGN 4
 
-![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20devraj.jpg)
+|<img src="https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20devraj.jpg" width="700" height="800">|
+
 
 # 1.10 MORPHOLOGICAL CHART
 
-![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/MORPHOLOGICAL%20CHART%20GITHUB.jpg)
+|<img src="https://github.com/G-Division-2021-22/G3-Repository/blob/main/MORPHOLOGICAL%20CHART%20GITHUB.jpg" width="700" height="800">|
 
 # 1.11 PUGH CHART
 
@@ -114,28 +115,26 @@ The robot should draw various designs using rangoli and the designs must be free
 
 This project is done under the guidance of Prof. Rakhee. Kallimani
 
-![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/rakhee%20mam.jpg)
+|<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/rakhee%20mam.jpg" width="400" height="400">|
 
 The following are the members:
 
 1. SOHAIL S MADIWALE
 
-![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/sohail.jpeg)
+|<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/sohail.jpeg" width="300" height="300">|
 
 
 2. OLIVE DRAGO
 
-![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/olive%201.jpeg)____
-
+|<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/olive%201.jpeg" width="300" height="300">|
 
 3. EARL RODRIGUES
 
-![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/earl.jpeg)
-
+|<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/earl.jpeg" width="300" height="300">|
 
 4. DEVRAJ YALAVIGI
 
-![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpg)
+|<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpg" width="300" height="300">|
 
 
 
