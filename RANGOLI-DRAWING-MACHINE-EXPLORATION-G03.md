@@ -104,11 +104,11 @@ The robot should draw various designs using rangoli and the designs must be free
 
 # 1.10 MORPHOLOGICAL CHART
 
-
+![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/MORPHOLOGICAL%20CHART%20GITHUB.jpg)
 
 # 1.11 PUGH CHART
 
-
+..
 
 # 1.12 MEMBERS AND MENTORS
 
