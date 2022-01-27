@@ -79,6 +79,11 @@ The robot should draw various designs using rangoli and the designs must be free
 
 4)The robot can also be used to make markings on ground for sport events.
 
+# FUNCTION TREE 
+![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/WhatsApp%20Image%202022-01-23%20at%202.42.28%20AM.jpeg)
+# FUNCTIONAL CLUSTERING 
+![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/FUNCTIONAL%20TREE.jpeg)
+
 # 1.7 MEMBERS AND MENTORS
 
 This project is done under the guidance of Prof. Rakhee. Kallimani
@@ -105,11 +110,6 @@ The following are the members:
 4. DEVRAJ YALAVIGI
 
 ![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpg)
-
-# FUNCTION TREE 
-![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/WhatsApp%20Image%202022-01-23%20at%202.42.28%20AM.jpeg)
-# FUNCTIONAL CLUSTERING 
-![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/FUNCTIONAL%20TREE.jpeg)
 
 
 
