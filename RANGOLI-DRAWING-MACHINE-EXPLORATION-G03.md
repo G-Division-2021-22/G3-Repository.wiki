@@ -96,9 +96,10 @@ The robot should draw various designs using rangoli and the designs must be free
 
 3. DESIGN 3
 
-
+https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20earl.jpg
 
 4. DESIGN 4
+
 
 
 # 1.10 MEMBERS AND MENTORS
