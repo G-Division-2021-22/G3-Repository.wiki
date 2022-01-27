@@ -88,7 +88,7 @@ The robot should draw various designs using rangoli and the designs must be free
 # 1.9 CONCEPT DESIGN
 1. DESIGN 1
 
-![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20sohail.jpg)
+![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20sohail.jpg)|<img src="https://your-image-url.type" width="100" height="100">|
 
 2. DESIGN 2
 
