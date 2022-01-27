@@ -100,9 +100,17 @@ The robot should draw various designs using rangoli and the designs must be free
 
 4. DESIGN 4
 
+![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20devraj.jpg)
+
+# 1.10 MORPHOLOGICAL CHART
 
 
-# 1.10 MEMBERS AND MENTORS
+
+# 1.11 PUGH CHART
+
+
+
+# 1.12 MEMBERS AND MENTORS
 
 This project is done under the guidance of Prof. Rakhee. Kallimani
 
