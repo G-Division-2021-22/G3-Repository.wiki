@@ -92,9 +92,10 @@ The robot should draw various designs using rangoli and the designs must be free
 
 2. DESIGN 2
 
-
+![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20olive.jpg)
 
 3. DESIGN 3
+
 
 
 4. DESIGN 4
