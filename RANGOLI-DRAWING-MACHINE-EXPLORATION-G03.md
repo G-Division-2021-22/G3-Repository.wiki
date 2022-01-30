@@ -80,10 +80,10 @@ The robot should draw various designs using rangoli and the designs must be free
 4)The robot can also be used to make markings on ground for sport events.
 
 # 1.7 FUNCTION TREE 
-![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/WhatsApp%20Image%202022-01-23%20at%202.42.28%20AM.jpeg)
 
-# 1.8 FUNCTIONAL CLUSTERING 
-![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/FUNCTIONAL%20TREE.jpeg)
+
+# 1.8 SUBSYTEM \FUNCTIONAL CLUSTERING
+
 
 # 1.9 CONCEPT DESIGN
 1. DESIGN 1
@@ -105,7 +105,7 @@ The robot should draw various designs using rangoli and the designs must be free
 
 # 1.10 MORPHOLOGICAL CHART
 
-|<img src="https://github.com/G-Division-2021-22/G3-Repository/blob/main/MORPHOLOGICAL%20CHART%20GITHUB.jpg" width="700" height="800">|
+|<img src=" " width="700" height="800">|
 
 # 1.11 PUGH CHART
 
