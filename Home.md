@@ -4,7 +4,7 @@ Welcome to the G3-Repository WIKI!!
 # 1. EXPLORATION G03
 ## 1.1 THE MEMBERS OF EXPLORATION G03
 | Si.No | Name | Address | Photo | Hobbies | Sports | School | 
-|-------|------|---------|-------|---------|--------|
+|-------|------|---------|-------|---------|--------|--------|
 |1| Sohail S Madiwale| Club road, Belgaum|![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/f28fc843-f1dd-4619-bb92-5fd171270c7d.jpg) |Writing quotes and novels, Sporting | Football, Badminton, Cricket, Throwball, Basketball, Handball, Hockey, Netball, Volleyball, Table tennis|
 |2| Olive Drago| Hindwadi, Belgaum |![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/olive%201.jpeg) | Playing Keyboard, Craft| Badminton, Basketball|
 |3| Earl Rodrigues| Goa | ![](https://github.com/EXPLORATIONG03/Activity-1/blob/main/31dd8ed2-7155-4c99-970e-d1cfd551b258%20-%20Copy.jpg?raw=true)| Drawing| Football| 
