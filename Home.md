@@ -1,5 +1,8 @@
 Welcome to the G3-Repository WIKI!!
 
+## This project is done under the guidance of Prof. Rakhee. Kallimani
+
+|<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/rakhee%20mam.jpg" width="400" height="400">|
 
 # 1. EXPLORATION G03
 ## 1.1 THE MEMBERS OF EXPLORATION G03
