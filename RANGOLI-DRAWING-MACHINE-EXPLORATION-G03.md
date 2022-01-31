@@ -85,7 +85,7 @@ The robot should draw various designs using rangoli and the designs must be free
 
 # 1.8 SUBSYTEM \FUNCTIONAL CLUSTERING
 
-
+![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/SUBSYSTEMS.jpg)
 
 # 1.9 CONCEPT DESIGN
 
