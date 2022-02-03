@@ -39,7 +39,7 @@
 | 4. | The robot should drop the defined amount of rangoli powder | 
 
 ## Problem definition version 1.1:
-Design a semi automatic rabgoli drawing robot which can draw various rangoli designs on the floor.
+Design a semi automatic rangoli drawing robot which can draw various rangoli designs on the floor.
 The robot should be portable , user friendly and should draw freehand and dotted designs. 
 
 # 1.4 IDENTIFY CONSTRAINTS 
