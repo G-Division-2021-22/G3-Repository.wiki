@@ -114,7 +114,7 @@ The robot should draw various designs using rangoli and the designs must be free
 |  |            |STENCIL|SPOON|CONE|
 |2.|Cleaning the Rangoli| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/wiper.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/scruber.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/broom.jpg) |
 |  |            |WIPER|SCRUB|BROOM|
-|3.|Indication| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/buzzer.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/led%20indicators.jpg) |  |
+|3.|Indication| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/buzzer.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/led%20indicators.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/led%20%2B%20buzzer.jpg) |
 |  |            |BUZZER|LED|BUZZER+LED|
 |4.|Make markings for various events|  |  |  |
 |  |            |FOOTBALL GROUND|ROAD MARKINGS|SHAPES DRAWINGS|
