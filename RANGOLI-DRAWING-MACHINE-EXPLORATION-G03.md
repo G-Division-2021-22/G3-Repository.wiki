@@ -47,7 +47,7 @@ The robot should be portable , user friendly and should draw freehand and dotted
 |-------|-------------|
 | 1.| The weight of the robot should be less then or equal to 1.5 kgs |
 | 2.| The dimensions of the robot should be 2ftx2ftx2ft.|
-| 3.| The cost of the machine should not be more than Rs 1000/-|
+| 3.| The cost of the machine should not be more than Rs 2000/-|
 | 4.| The size of the dots should be min 5x5 and max 10x10 |
 | 5.| There should be min 4 and max 21 dots per  design.|
 | 6.| The max rangoli powder used for 1 design in 200 gms |
