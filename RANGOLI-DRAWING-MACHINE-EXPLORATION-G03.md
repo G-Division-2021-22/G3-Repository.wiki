@@ -11,7 +11,7 @@
 | 2. | On what surface should the robot work?|Plane surface          | OBJECTIVE        |
 | 3. | What should be the approx. weight of the robot?|Less than or equal to 1.5 Kgs.         |    CONSTRAINT     |
 | 4. | What should be the size/dimensions of the robot?|2ft x 2ft x 2ft         | CONSTRAINT        |
-| 5. | What should be the approx. cost of the robot?|Not more than Rs1000.         |  CONSTRAINT       |
+| 5. | What should be the approx. cost of the robot?|Not more than Rs2000.         |  CONSTRAINT       |
 | 6. | What type of design should the robot prepare?|Dotted, Free hand|  FUNCTION       |
 | 7. | What is the approx. size of the design?| Min 5x5 and max 10x10        | CONSTRAINT        |
 | 8. | Is the design continuous or non continuous?|   It depends upon the type of design however it should be continuous as well as non  continuous       | OBJECTIVE         |
