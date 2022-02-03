@@ -112,7 +112,7 @@ The robot should draw various designs using rangoli and the designs must be free
 |-----|---------|------|------|------|
 |1.| Drawing various designs using rangoli powder.| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/STENCIL.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/SPOON.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/CONE.jpg) |
 |  |            |STENCIL|SPOON|CONE|
-|2.|Cleaning the Rangoli|  |  |  |
+|2.|Cleaning the Rangoli| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/wiper.jpg) |  |  |
 |  |            |WIPER|SCRUB|BROOM|
 |3.|Indication|  |  |  |
 |  |            |BUZZER|LED|BUZZER+LED|
