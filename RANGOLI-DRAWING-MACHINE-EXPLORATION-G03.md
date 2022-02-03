@@ -113,7 +113,7 @@ The robot should draw various designs using rangoli and the designs must be free
 
 # 1.11 PUGH CHART
 
-..
+![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/3ba6c8b0-2516-4575-acb1-dd8764d11298.jpg)
 
 # 1.12 MEMBERS AND MENTORS
 
