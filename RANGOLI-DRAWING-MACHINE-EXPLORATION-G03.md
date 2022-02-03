@@ -116,7 +116,7 @@ The robot should draw various designs using rangoli and the designs must be free
 |  |            |WIPER|SCRUB|BROOM|
 |3.|Indication| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/buzzer.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/led%20indicators.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/led%20%2B%20buzzer.jpg) |
 |  |            |BUZZER|LED|BUZZER+LED|
-|4.|Make markings for various events| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/football-pitch-corner-K04JAH.jpg) |  |  |
+|4.|Make markings for various events| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/football-pitch-corner-K04JAH.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/road%20marking.jpg) |  |
 |  |            |FOOTBALL GROUND|ROAD MARKINGS|SHAPES DRAWINGS|
 
 # 1.11 PUGH CHART
