@@ -104,7 +104,7 @@ The robot should draw various designs using rangoli and the designs must be free
 
 4. DESIGN 4
 
-|<img src="https://github.com/G-Division-2021-22/G3-Repository/blob/main/design%20devraj.jpg" width="700" height="800">|
+|<img src="https://github.com/G-Division-2021-22/G3-Repository/blob/main/devraj.jpeg" width="700" height="800">|
 
 
 # 1.10 MORPHOLOGICAL CHART
