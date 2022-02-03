@@ -110,7 +110,7 @@ The robot should draw various designs using rangoli and the designs must be free
 # 1.10 MORPHOLOGICAL CHART
 |SL.NO|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|
 |-----|---------|------|------|------|
-|1.| Drawing various designs using rangoli powder.| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/STENCIL.jpg) |  |  |
+|1.| Drawing various designs using rangoli powder.| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/STENCIL.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/SPOON.jpg) |  |
 |  |            |STENCIL|SPOON|CONE|
 |2.|Cleaning the Rangoli|  |  |  |
 |  |            |WIPER|SCRUB|BROOM|
