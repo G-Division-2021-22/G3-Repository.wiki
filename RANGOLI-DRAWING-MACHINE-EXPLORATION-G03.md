@@ -13,7 +13,7 @@
 | 4. | What should be the size/dimensions of the robot?|2ft x 2ft x 2ft         | CONSTRAINT        |
 | 5. | What should be the approx. cost of the robot?|Not more than Rs2000.         |  CONSTRAINT       |
 | 6. | What type of design should the robot prepare?|Dotted, Free hand|  FUNCTION       |
-| 7. | What is the approx. size of the design?| Min 5x5 and max 10x10        | CONSTRAINT        |
+| 7. | What is the approx. size of the design?| Min 5x5 inches and max 10x10 inches       | CONSTRAINT        |
 | 8. | Is the design continuous or non continuous?|   It depends upon the type of design however it should be continuous as well as non  continuous       | OBJECTIVE         |
 | 9. | Should the robot be automatic or semi-automatic?|It should be semi automatic.         |  OBJECTIVE        |          
 | 10.| Should the robot be portable or fixed?        |    It should be portable      |OBJECTIVE          |          
