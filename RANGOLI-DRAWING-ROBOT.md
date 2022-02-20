@@ -171,12 +171,11 @@ The x-y plotter has a two axis control and a special mechanism to raise and lowe
 2. Spray some amount of water on that surface.
 3. Clean it once again with wiper.
 
+# 1.14 TOOLS AND SOFTWARES USED
+1. ARDUINO IDE
+2. SOLDERING KIT
 
-
-
-
-
-# 1.14 MEMBERS AND MENTORS
+# 1.15 MEMBERS AND MENTORS
 
 This project is done under the guidance of Prof. Rakhee. Kallimani
 
