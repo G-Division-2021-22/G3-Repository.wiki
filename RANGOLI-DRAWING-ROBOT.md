@@ -165,6 +165,11 @@ The x-y plotter has a two axis control and a special mechanism to raise and lowe
 
 ## 1.13.2 WORKING
 
+	We will be given a list of various drawings and designs which has to be drawn by the robot. We will write the Arduino codes for every design and drawings and hence the robot will draw the designs reading the following codes. The rangoli powder will be placed into the cone or sprinkler according to the use. The robot will draw the Rangoli design of the given code taking care of where and where not to drop the Rangoli powder. We will ensure that the robot does not smudge the design or overdraw.
+ After the design/ drawing is completed we will clean the whole surface which includes the following steps:
+1. Gather the rangoli powder at one place with the help of wiper.
+2. Spray some amount of water on that surface.
+3. Clean it once again with wiper.
 
 
 
