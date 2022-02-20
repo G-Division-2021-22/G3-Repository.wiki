@@ -124,7 +124,47 @@ The robot should draw various designs using rangoli and the designs must be free
 
 ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/SOHAIL.jpg)
 
-# 1.12 MEMBERS AND MENTORS
+# 1.12 THE LIST OF COMPONENTS USED
+
+## 1.12.1 SENSORS
+
+| SL.NO | NAME | FUNCTION | PRICE | PLACE OF AVALIBILITY |
+|-------|------|----------|-------|----------------------|
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+
+## 1.12.2 ACTUATORS
+| SL.NO | NAME | FUNCTION | PRICE | PLACE OF AVALIBILITY |
+|-------|------|----------|-------|----------------------|
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+
+## 1.12.3 LIST OF OTHER COMPONENTS
+| SL.NO | NAME | FUNCTION | PRICE | PLACE OF AVALIBILITY |
+|-------|------|----------|-------|----------------------|
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+|       |      |          |       |                      |
+
+
+
+
+
+# 1.13 MEMBERS AND MENTORS
 
 This project is done under the guidance of Prof. Rakhee. Kallimani
 
@@ -135,7 +175,6 @@ The following are the members:
 1. SOHAIL S MADIWALE
 
 |<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/sohail.jpeg" width="300" height="300">|
-
 
 2. OLIVE DRAGO
 
