@@ -178,8 +178,8 @@ We will ensure that the robot does not smudge the design or overdraw.
 # 1.14 TOOLS AND SOFTWARES USED
 | SL.NO | NAME | FUNCTION |
 |-------|------|----------|
-|1.     | ARDUINO IDE |      |
-|2.     |SOLDERING KIT |      |
+|1.     | ARDUINO IDE |  Used for writing code, compiling the code to check if any errors are there and uploading the code to the Arduino.     |
+|2.     |SOLDERING KIT | Used to build and develop the model     |
 
 # 1.15 MEMBERS AND MENTORS
 
