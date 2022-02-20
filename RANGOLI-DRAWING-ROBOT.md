@@ -156,11 +156,22 @@ The robot should draw various designs using rangoli and the designs must be free
 |11.    |WATER SPRAY      |To spray the water on floor to clean the rangoli.          |       |                      |
 |12.    |WIPER      |To wipe the water to clean the particular area.          |       |                      |
 
+# 1.13 SUMMARY OF THE MECHANISM AND WORKING
+
+## 1.13.1 MECHANISM
+
+### XY PLOTTER MECHANISM
+The x-y plotter has a two axis control and a special mechanism to raise and lower the pen. The plotter has a hole in its base where the pen goes through.
+
+## 1.13.2 WORKING
 
 
 
 
-# 1.13 MEMBERS AND MENTORS
+
+
+
+# 1.14 MEMBERS AND MENTORS
 
 This project is done under the guidance of Prof. Rakhee. Kallimani
 
