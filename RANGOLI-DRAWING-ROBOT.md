@@ -11,21 +11,21 @@
 | 1. | What should be the basic function of the robot?|The robot should draw various designs using Rangoli. |FUNCTION|
 | 2. | On what surface should the robot work?|Plane surface          | OBJECTIVE        |
 | 3. | What should be the approx. weight of the robot?|Less than or equal to 1.5 Kgs.         |    CONSTRAINT |
-| 4. | What should be the size/dimensions of the robot?|2ft x 2ft x 2ft         | CONSTRAINT |
-| 5. | What should be the approx. cost of the robot?|Not more than Rs2000.         |  CONSTRAINT|
+| 4. | What should be the size/dimensions of the robot?| not more than 2ft x 2ft x 2ft         | CONSTRAINT |
+| 5. | What should be the approx. cost of the robot?|Not more than Rs7000.         |  CONSTRAINT|
 | 6. | What type of design should the robot prepare?|Dotted, Free hand|  FUNCTION       |
 | 7. | What is the approx. size of the design?| Min 5x5 inches and max 10x10 inches       | CONSTRAINT |
-| 8. | Is the design continuous or non continuous?|   It depends upon the type of design however it should be continuous as well as non  continuous       | OBJECTIVE         |
+| 8. | Is the design continuous or non continuous?| it is continuous   | OBJECTIVE         |
 | 9. | Should the robot be automatic or semi-automatic?|It should be semi automatic.         |  OBJECTIVE        |          
-| 10.| Should the robot be portable or fixed?        |    It should be portable      |OBJECTIVE          |          
+| 10.| Should the robot be portable or fixed?        |    It should be fixed     |OBJECTIVE          |          
 | 11.| How many dots should a dotted design contain?        |  Max 21 and min 4       |    CONSTRAINT    |          
 | 12.| What should be the maximum amount of rangoli powder used in 1 design?        |   200 gms      | CONSTRAINT        |          
-| 13.| How many hours should the machine work continuously?        |2hrs         |  CONSTRAINT       |
+| 13.| How many hours should the machine work continuously?        |1hrs         |  CONSTRAINT       |
 # 1.2 BASIC SURVEY AND REQUIREMENTS 
 | SL.NO | OBSERVATIONS FROM SURVEYS | REQUIREMENTS |
 |-------|---------------------------|--------------|
 | 1. | BASIC FUNCTION| DRAW DESIGN USING RANGOLI |
-| 2. | COST | NOT MORE THAN RS 1000/-|
+| 2. | COST | NOT MORE THAN RS 7000/-|
 | 3. | WEIGHT | LESS THAN OR EQUAL TO 1.5 KGS |
 | 4. | DIMENSIONS | 2FTX2FTX2FT | 
 | 5. | TYPE OF DESIGN | DOTTED , FREE HAND |
@@ -35,7 +35,7 @@
 | SL.NO | OBJECTIVES |
 |-------|------------|
 | 1. | The robot should be semi-automatic |
-| 2. | The robot should be portable |
+| 2. | The robot should be fixed |
 | 3. | The robot should be user friendly |
 | 4. | The robot should drop the defined amount of rangoli powder | 
 
@@ -48,15 +48,15 @@ The robot should be portable , user friendly and should draw freehand and dotted
 |-------|-------------|
 | 1.| The weight of the robot should be less then or equal to 1.5 kgs |
 | 2.| The dimensions of the robot should be 2ftx2ftx2ft.|
-| 3.| The cost of the machine should not be more than Rs 2000/-|
+| 3.| The cost of the machine should not be more than Rs 7000/-|
 | 4.| The size of the dots should be min 5x5 and max 10x10 |
 | 5.| There should be min 4 and max 21 dots per  design.|
 | 6.| The max rangoli powder used for 1 design in 200 gms |
-| 7 | The robot should work for 2 hrs continuously |
+| 7 | The robot should work for 1 hrs continuously |
 
 ## Problem definition version 1.2:
 The rangoli drawing robot shouldn't exceed 1.5 kgs of weight. The dimensions of the robot should be 2ftx2ftx2ft.
-The cost of the machine should not exceed Rs 1000/-. The size of the dots must eb min 5x5 and max 10x10 respectively. A single design should have min 4 and max 21 dots and max 200 gms of rangoli powder should be used in a single design.
+The cost of the machine should not exceed Rs 7000/-. The size of the dots must eb min 5x5 and max 10x10 respectively. A single design should have min 4 and max 21 dots and max 200 gms of rangoli powder should be used in a single design.
 
 # 1.5 ESTABLISH FUNCTIONS 
 | SL.NO | FUNCTIONS |
@@ -73,13 +73,10 @@ The cost of the machine should not exceed Rs 1000/-. The size of the dots must e
 The robot should draw various designs using rangoli and the designs must be freehand and dotted. The robot should not smudge the already drawn design while drawing over lapping figures. 
 
 # 1.6 MORE PRACTICAL USAGE
-1)On a large scale the bot could be used to make the boundaries of racing tracks.
 
-2)The bot could also be used as an aid to teaching in pre-school where it could serve as an interactive and fun way to learn shapes, alphabets and serve as an extremely effective tool for visual learning.
+1)The robot can also be used for writing
 
-3)A more sophisticated version of the bot could also be used as an effective tool for interior decoration.
-
-4)The robot can also be used to make markings on ground for sport events.
+2)The bot could also be used as an aid to teaching in pre-school where it could serve as an interactive and fun way to learn shapes, alphabets.
 
 # 1.7 FUNCTION TREE 
 
