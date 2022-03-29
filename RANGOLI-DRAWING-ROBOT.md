@@ -123,35 +123,27 @@ The robot should draw various designs using rangoli and the designs must be free
 
 # 1.12 THE LIST OF COMPONENTS USED
 
-## 1.12.1 SENSORS
-
+## 1.12.1 ACTUATORS
 | SL.NO | NAME | FUNCTION | PRICE | PLACE OF AVALIBILITY |
 |-------|------|----------|-------|----------------------|
-|1.     | POSITION SENSORS|   Detect the movement of the robot       |       |                      |
-|  2.   | PROXIMITY SENSORS (IR) | Detect the presence of nearby objects without any physical contact         |       |                      |
-|    3. | COLOUR SENSOR     |Determine the colour          |       |                      |
-
-## 1.12.2 ACTUATORS
-| SL.NO | NAME | FUNCTION | PRICE | PLACE OF AVALIBILITY |
-|-------|------|----------|-------|----------------------|
-| 1.      |   DC MOTORS   | Converts direct current electrical energy into mechanical energy         |       |                      |
-|   2.    | SG 90 MICRO servo motor     |High torque motor to control their rotation.          |       |                      |
+| 1.    |   STEPPER MOTORS   | The stepper motor will rotate a fixed angle according to the direction set for the stepper motor.        |       |                      
+|   2.  | SG 90 MICRO servo motor     | High torque motor to control their rotation.          |       |                      |
 
 ## 1.12.3 LIST OF OTHER COMPONENTS
 | SL.NO | NAME | FUNCTION | PRICE | PLACE OF AVALIBILITY |
 |-------|------|----------|-------|----------------------|
-|1.     |ARDUINO UNO|Programmable open-source microcontroller board that can be integrated into a variety of electronic projects.| |  |                      
-|2.     |H BRIDGE L298      | Allows speed and direction control of two DC motors at the same time.         |       |                      |
-|3.     |220 mAh BATTERY      |Stores chemical energy and converts it to electrical energy          |       |                      |
-|4.     |CASTER WHEEL      |To rotate the robot in various places          |       |                      |
-|5.     |BREAD BOARD      |Used to build and test circuits quickly before finalizing any circuit design          |       |                      |
-|6.     |JUMPER WIRES      |Connect two points to each other without soldering.          |       |                      |
-|7.     |MINI USB CABLE      |Used to transfer data between computers with at least one USB port.          |       |                      |
-|8.     |RANGOLI STENCIL      |To draw a design printed on stencil.          |       |                      |
-|9.     |RANGOLI CONES      |Equip the rangoli powder.          |       |                      |
-|10.    |RANGOLI SPRINKLES      |Equip the rangoli powder.          |       |                      |
-|11.    |WATER SPRAY      |To spray the water on floor to clean the rangoli.          |       |                      |
-|12.    |WIPER      |To wipe the water to clean the particular area.          |       |                      |
+|1.     | ARDUINO UNO | Programmable open-source microcontroller board that can be integrated into a variety of electronic projects.| |  |                      
+|2.     | H BRIDGE L298      | Allows speed and direction control of two DC motors at the same time.         |       |                      |
+|3.     | 220 mAh BATTERY      |Stores chemical energy and converts it to electrical energy          |       |                      |
+|4.     | CASTER WHEEL      |To rotate the robot in various places          |       |                      |
+|5.     | BREAD BOARD      |Used to build and test circuits quickly before finalizing any circuit design          |       |                      |
+|6.     | JUMPER WIRES      |Connect two points to each other without soldering.          |       |                      |
+|7.     | MINI USB CABLE      |Used to transfer data between computers with at least one USB port.          |       |                      |
+|8.     | RANGOLI STENCIL      |To draw a design printed on stencil.          |       |                      |
+|9.     | RANGOLI CONES      |Equip the rangoli powder.          |       |                      |
+|10.    | RANGOLI SPRINKLES      |Equip the rangoli powder.          |       |                      |
+|11.    | WATER SPRAY      |To spray the water on floor to clean the rangoli.          |       |                      |
+|12.    | WIPER      |To wipe the water to clean the particular area.          |       |                      |
 
 # 1.13 SUMMARY OF THE MECHANISM AND WORKING
 
