@@ -11,7 +11,7 @@
 | 1. | What should be the basic function of the robot?|The robot should draw various designs using Rangoli. |FUNCTION|
 | 2. | On what surface should the robot work?|Plane surface          | OBJECTIVE        |
 | 3. | What should be the approx. weight of the robot?|Less than or equal to 1.5 Kgs.         |    CONSTRAINT |
-| 4. | What should be the size/dimensions of the robot?| not more than 2ft x 2ft x 2ft         | CONSTRAINT |
+| 4. | What should be the size/dimensions of the robot?| not more than 1ft x 1ft x 1ft         | CONSTRAINT |
 | 5. | What should be the approx. cost of the robot?|Not more than Rs7000.         |  CONSTRAINT|
 | 6. | What type of design should the robot prepare?|Dotted, Free hand|  FUNCTION       |
 | 7. | What is the approx. size of the design?| Min 5x5 inches and max 10x10 inches       | CONSTRAINT |
@@ -27,7 +27,7 @@
 | 1. | BASIC FUNCTION| DRAW DESIGN USING RANGOLI |
 | 2. | COST | NOT MORE THAN RS 7000/-|
 | 3. | WEIGHT | LESS THAN OR EQUAL TO 1.5 KGS |
-| 4. | DIMENSIONS | 2FTX2FTX2FT | 
+| 4. | DIMENSIONS | 1FTX1FTX1FT | 
 | 5. | TYPE OF DESIGN | DOTTED , FREE HAND |
 | 6. | SIZE OF DESIGN | MIN 5X5 AND MAX 10 X 10 |
 | 7. |NO OF DOTS IN ONE DESIGN | MIN 4 ANS MAX 21 |
@@ -47,7 +47,7 @@ The robot should be portable , user friendly and should draw freehand and dotted
 | SL.NO | CONSTRAINTS |
 |-------|-------------|
 | 1.| The weight of the robot should be less then or equal to 1.5 kgs |
-| 2.| The dimensions of the robot should be 2ftx2ftx2ft.|
+| 2.| The dimensions of the robot should be 1ftx1ftx1ft.|
 | 3.| The cost of the machine should not be more than Rs 7000/-|
 | 4.| The size of the dots should be min 5x5 and max 10x10 |
 | 5.| There should be min 4 and max 21 dots per  design.|
@@ -65,7 +65,7 @@ The cost of the machine should not exceed Rs 7000/-. The size of the dots must e
 | 2. | The robot should draw freehand and dotted designs |
 | 3. | The robot should not smudge the already drawn rangoli design while while drawing overlapping figures.|
 | 4. | Indicate the commencement of the robot |
-| 5. | The rangoli powder should be stored in a bottle tightly to ensure non leakage.
+| 5. | The rangoli powder should be stored in a bottle tightly to ensure non leakage|
 | 6. | It should detect the amount of rangoli left in the bottle | 
 | 7. | It should indicate once the drawing is complected |
 
