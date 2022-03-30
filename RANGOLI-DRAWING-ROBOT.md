@@ -186,4 +186,3 @@ The following are the members:
 |<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpg" width="300" height="300">|
 
 
-
