@@ -110,11 +110,9 @@ The robot should draw various designs using rangoli and the designs must be free
 |-----|---------|------|------|------|
 |1.| Drawing various designs using rangoli powder.| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/STENCIL.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/SPOON.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/CONE.jpg) |
 |  |            |STENCIL|SPOON|CONE|
-|2.|Cleaning the Rangoli| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/wiper.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/scruber.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/broom.jpg) |
-|  |            |WIPER|SCRUB|BROOM|
-|3.|Indication| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/buzzer.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/led%20indicators.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/led%20%2B%20buzzer.jpg) |
+|2.|Indication| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/buzzer.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/led%20indicators.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/led%20%2B%20buzzer.jpg) |
 |  |            |BUZZER|LED|BUZZER+LED|
-|4.|Make markings for various events| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/football-pitch-corner-K04JAH.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/road%20marking.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/SHAPES%20DRAWINGS.jpg) |
+|3.|Make markings for various events| ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/football-pitch-corner-K04JAH.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/road%20marking.jpg) | ![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/SHAPES%20DRAWINGS.jpg) |
 |  |            |FOOTBALL GROUND|ROAD MARKINGS|SHAPES DRAWINGS|
 
 # 1.11 PUGH CHART
