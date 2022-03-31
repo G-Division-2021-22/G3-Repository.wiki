@@ -68,6 +68,10 @@ The cost of the machine should not exceed Rs 7000/-. The size of the dots must e
 | 5. | The rangoli powder should be stored in a bottle tightly to ensure non leakage|
 | 6. | It should detect the amount of rangoli left in the bottle | 
 | 7. | It should indicate once the drawing is complected |
+#SOFTWARE DETAILS
+We have used benbox software for the design input , various design can be drawn using benbox 
+
+
 
 ## Problem definition version 1.3:
 The robot should draw various designs using rangoli and the designs must be freehand and dotted. The robot should not smudge the already drawn design while drawing over lapping figures. 
@@ -184,5 +188,5 @@ The following are the members:
 4. DEVRAJ YALAVIGI
 
 |<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpg" width="300" height="300">|
-|<img src="https://user-images.githubusercontent.com/97503091/160774674-ee61d01c-4cd6-417b-9ad5-fbaadf7b5cf0.jpg" width=300" height="300">|
+
 
