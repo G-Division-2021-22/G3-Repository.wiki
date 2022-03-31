@@ -20,7 +20,7 @@
 | 10.| Should the robot be portable or fixed?        |    It should be portable    |OBJECTIVE          |          
 | 11.| How many dots should a dotted design contain?        |  Max 21 and min 4       |    CONSTRAINT    |          
 | 12.| What should be the maximum amount of rangoli powder used in 1 design?        |   200 gms      | CONSTRAINT        |          
-| 13.| How many hours should the machine work continuously?        |1hrs         |  CONSTRAINT       |
+
 # 1.2 BASIC SURVEY AND REQUIREMENTS 
 | SL.NO | OBSERVATIONS FROM SURVEYS | REQUIREMENTS |
 |-------|---------------------------|--------------|
@@ -52,7 +52,7 @@ The robot should be portable , user friendly and should draw freehand and dotted
 | 4.| The size of the dots should be min 5x5 and max 10x10 |
 | 5.| There should be min 4 and max 21 dots per  design.|
 | 6.| The max rangoli powder used for 1 design in 200 gms |
-| 7 | The robot should work for 1 hrs continuously |
+
 
 ## Problem definition version 1.2:
 The rangoli drawing robot shouldn't exceed 1.5 kgs of weight. The dimensions of the robot should be 2ftx2ftx2ft.
