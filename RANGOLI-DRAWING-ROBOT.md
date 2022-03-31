@@ -68,6 +68,7 @@ The cost of the machine should not exceed Rs 7000/-. The size of the dots must b
 | 5. | The rangoli powder should be stored in a bottle tightly to ensure non leakage|
 | 6. | It should detect the amount of rangoli left in the bottle | 
 | 7. | It should indicate once the drawing is completed |
+
 #SOFTWARE DETAILS
 We have used BENBOX software for the design input , various design can be drawn using BENBOX.
 
