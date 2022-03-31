@@ -69,10 +69,6 @@ The cost of the machine should not exceed Rs 7000/-. The size of the dots must b
 | 6. | It should detect the amount of rangoli left in the bottle | 
 | 7. | It should indicate once the drawing is completed |
 
-#SOFTWARE DETAILS
-We have used BENBOX software for the design input , various design can be drawn using BENBOX.
-
-
 
 ## Problem definition version 1.3:
 The robot should draw various designs using rangoli and the designs must be freehand and dotted. The robot should not smudge the already drawn design while drawing over lapping figures. 
@@ -153,6 +149,45 @@ The robot should draw various designs using rangoli and the designs must be free
 |-------|------|----------|
 |1.     | ARDUINO IDE |  Used for writing code, compiling the code to check if any errors are there and uploading the code to the Arduino.     |
 |2.     |SOLDERING KIT | Used to build and develop the model     |
+|3.     | BENBOX       | We have used BENBOX software for the design input , various design can be drawn using BENBOX. |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+`
+
 
 # 1.15 MEMBERS AND MENTORS
 
