@@ -55,8 +55,8 @@ The robot should be portable , user friendly and should draw freehand and dotted
 
 
 ## Problem definition version 1.2:
-The rangoli drawing robot shouldn't exceed 1.5 kgs of weight. The dimensions of the robot should be 2ftx2ftx2ft.
-The cost of the machine should not exceed Rs 7000/-. The size of the dots must eb min 5x5 and max 10x10 respectively. A single design should have min 4 and max 21 dots and max 200 gms of rangoli powder should be used in a single design.
+The rangoli drawing robot shouldn't exceed 1.5 kgs of weight. The dimensions of the robot should be 1ftx1ftx1ft.
+The cost of the machine should not exceed Rs 7000/-. The size of the dots must be min 5x5 and max 10x10 respectively. A single design should have min 4 and max 21 dots and max 200 gms of rangoli powder should be used in a single design.
 
 # 1.5 ESTABLISH FUNCTIONS 
 | SL.NO | FUNCTIONS |
