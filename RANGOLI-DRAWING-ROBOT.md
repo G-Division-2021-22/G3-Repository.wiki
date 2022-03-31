@@ -184,5 +184,5 @@ The following are the members:
 4. DEVRAJ YALAVIGI
 
 |<img src="https://github.com/EXPLORATIONG03/Activity-1/blob/main/devraj.jpg" width="300" height="300">|
-
+|<img src="https://user-images.githubusercontent.com/97503091/160774674-ee61d01c-4cd6-417b-9ad5-fbaadf7b5cf0.jpg" width=300" height="300">|
 
