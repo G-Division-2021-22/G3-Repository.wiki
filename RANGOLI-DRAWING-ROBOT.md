@@ -67,9 +67,9 @@ The cost of the machine should not exceed Rs 7000/-. The size of the dots must e
 | 4. | Indicate the commencement of the robot |
 | 5. | The rangoli powder should be stored in a bottle tightly to ensure non leakage|
 | 6. | It should detect the amount of rangoli left in the bottle | 
-| 7. | It should indicate once the drawing is complected |
+| 7. | It should indicate once the drawing is completed |
 #SOFTWARE DETAILS
-We have used benbox software for the design input , various design can be drawn using benbox 
+We have used BENBOX software for the design input , various design can be drawn using BENBOX.
 
 
 
@@ -81,6 +81,8 @@ The robot should draw various designs using rangoli and the designs must be free
 1)The robot can also be used for writing
 
 2)The bot could also be used as an aid to teaching in pre-school where it could serve as an interactive and fun way to learn shapes, alphabets.
+
+3) In a large scale we can also use it to do markings on the ground.
 
 # 1.7 FUNCTION TREE 
 
@@ -131,31 +133,17 @@ The robot should draw various designs using rangoli and the designs must be free
 | 1.    |   STEPPER MOTORS   | The stepper motor will rotate a fixed angle according to the direction set for the stepper motor.        |       |                      
 |   2.  | SG 90 MICRO servo motor     | High torque motor to control their rotation.          |       |                      |
 
-## 1.12.3 LIST OF OTHER COMPONENTS
-| SL.NO | NAME | FUNCTION | PRICE | PLACE OF AVALIBILITY |
-|-------|------|----------|-------|----------------------|
-|1.     | ARDUINO UNO | Programmable open-source microcontroller board that can be integrated into a variety of electronic projects.|  |  |                      
-|2.     | 
-|3.     | 
-|4.     |
-|5.     | 
-|6.     | 
-|7.     | 
-|8.     | 
-|9.     | 
-|10.    | 
-|11.    | 
-|12.    | 
 
 # 1.13 SUMMARY OF THE MECHANISM AND WORKING
 
 ## 1.13.1 MECHANISM
 
-### PEN PLOTTER MECHANISM 
+### PEN PLOTTER MECHANISM (XY PLOTTER)
 
 2 Stepper motors are attached to the 2 compartments moving to and fro according to the predetermined code and servo motor handles the pouring of the rangoli from the pen.
 
 ## 1.13.2 WORKING
+2 Stepper motors are attached to the 2 compartments moving to and fro according to the predetermined code and servo motor handles the pouring of the rangoli from the pen. We are using a software named BENBOX in which we draw the required design. 
 
  
 
