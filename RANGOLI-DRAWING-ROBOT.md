@@ -17,7 +17,7 @@
 | 7. | What is the approx. size of the design?| Min 5x5 inches and max 10x10 inches       | CONSTRAINT |
 | 8. | Is the design continuous or non continuous?| it is continuous   | OBJECTIVE         |
 | 9. | Should the robot be automatic or semi-automatic?|It should be semi automatic.         |  OBJECTIVE        |          
-| 10.| Should the robot be portable or fixed?        |    It should be fixed     |OBJECTIVE          |          
+| 10.| Should the robot be portable or fixed?        |    It should be portable    |OBJECTIVE          |          
 | 11.| How many dots should a dotted design contain?        |  Max 21 and min 4       |    CONSTRAINT    |          
 | 12.| What should be the maximum amount of rangoli powder used in 1 design?        |   200 gms      | CONSTRAINT        |          
 | 13.| How many hours should the machine work continuously?        |1hrs         |  CONSTRAINT       |
@@ -35,7 +35,7 @@
 | SL.NO | OBJECTIVES |
 |-------|------------|
 | 1. | The robot should be semi-automatic |
-| 2. | The robot should be fixed |
+| 2. | The robot should be portable |
 | 3. | The robot should be user friendly |
 | 4. | The robot should drop the defined amount of rangoli powder | 
 
