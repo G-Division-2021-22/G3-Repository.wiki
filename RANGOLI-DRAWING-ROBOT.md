@@ -94,7 +94,7 @@ The robot should draw various designs using rangoli and the designs must be free
 
 1. DESIGN 1
 
-|<img src="https://github.com/G-Division-2021-22/G3-Repository/blob/main/sohail.jpeg" width="700" height="800">|
+|<img src="![](https://github.com/G-Division-2021-22/G3-Repository/blob/main/WhatsApp%20Image%202022-03-30%20at%2012.28.24%20(1).jpeg)" width="700" height="800">|
 
 2. DESIGN 2
 
